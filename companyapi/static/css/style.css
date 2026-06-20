@@ -1,0 +1,199 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Inter',sans-serif;
+}
+
+body{
+    background:#eaf7ff;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.container{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.login-card{
+
+    width:400px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,.1);
+}
+
+.logo-section{
+
+    text-align:center;
+
+    margin-bottom:25px;
+}
+
+.logo-section h1{
+
+    color:#7C3AED;
+
+    font-size:40px;
+
+    margin-bottom:10px;
+}
+
+.logo-section p{
+
+    color:#64748B;
+}
+
+.heading{
+
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+.heading h2{
+
+    color:#1E293B;
+
+    margin-bottom:10px;
+}
+
+.heading p{
+
+    color:#64748B;
+
+    line-height:1.6;
+}
+
+form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+}
+
+input{
+
+    padding:15px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:12px;
+
+    outline:none;
+}
+
+input:focus{
+
+    border-color:#7C3AED;
+}
+
+.forgot-password{
+
+    text-align:right;
+}
+
+.forgot-password a{
+
+    text-decoration:none;
+
+    color:#7C3AED;
+
+    font-size:14px;
+}
+
+button{
+
+    background:#111827;
+
+    color:white;
+
+    border:none;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+}
+
+.separator{
+
+    text-align:center;
+
+    margin:25px 0;
+
+    color:#94A3B8;
+}
+
+.signup{
+
+    text-align:center;
+}
+
+.signup span{
+
+    color:#64748B;
+}
+
+.signup a{
+
+    margin-left:5px;
+
+    text-decoration:none;
+
+    color:#7C3AED;
+
+    font-weight:600;
+}
+
+.access-section {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.access-section p {
+    color: #94A3B8;
+    font-size: 14px;
+    margin-bottom: 8px;  /* 10px tha, thoda kam karo */
+}
+
+.access-section a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    background: #7C3AED;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.access-section a:hover {
+    background: #6D28D9;
+}

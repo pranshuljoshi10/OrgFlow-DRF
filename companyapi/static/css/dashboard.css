@@ -1,0 +1,169 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#EEF3F8;
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+
+.card{
+    width:100%;
+    max-width:620px;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:28px;
+
+    border:1px solid #E2E8F0;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.05);
+}
+
+.logo-area{
+    text-align:center;
+}
+
+.logo-title{
+    font-size:42px;
+    font-weight:700;
+    color:#7C3AED;
+}
+
+.logo-sub{
+    color:#94A3B8;
+    margin-top:8px;
+    font-size:14px;
+}
+
+.divider{
+    height:1px;
+    background:#E2E8F0;
+    margin:30px 0;
+}
+
+.welcome{
+    text-align:center;
+}
+
+.welcome h1{
+    font-size:28px;
+    color:#0F172A;
+    margin-bottom:14px;
+}
+
+.welcome p{
+    color:#64748B;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.dashboard-box{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.item{
+    display:flex;
+
+    gap:18px;
+
+    align-items:center;
+
+    background:#F8FAFC;
+
+    border:1px solid #E2E8F0;
+
+    border-radius:18px;
+
+    padding:22px;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.item:hover{
+    transform:translateY(-4px);
+
+    border-color:#7C3AED;
+
+    box-shadow:0 10px 25px rgba(124,58,237,.15);
+}
+
+.icon-circle{
+    width:55px;
+    height:55px;
+
+    border-radius:50%;
+
+    background:#F3E8FF;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.icon-circle i{
+    font-size:24px;
+    color:#7C3AED;
+}
+
+.title{
+    color:#0F172A;
+    font-size:18px;
+    font-weight:600;
+
+    margin-bottom:5px;
+}
+
+.sub{
+    color:#94A3B8;
+    font-size:14px;
+}
+
+.info-box{
+    margin-top:30px;
+
+    background:#F0F9FF;
+
+    border:1px solid #BAE6FD;
+
+    border-radius:16px;
+
+    padding:18px;
+
+    display:flex;
+    gap:12px;
+}
+
+.info-box i{
+    color:#0284C7;
+    font-size:20px;
+}
+
+.info-box p{
+    color:#0369A1;
+    font-size:14px;
+
+    line-height:1.7;
+}

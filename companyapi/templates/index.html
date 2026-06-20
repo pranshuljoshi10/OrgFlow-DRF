@@ -1,0 +1,101 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrgFlow - Sign In</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="login-card">
+
+            <div class="logo-section">
+                <h1>OrgFlow</h1>
+                <p>Company Management System</p>
+            </div>
+
+            <div class="heading">
+                <h2>Login in with Username</h2>
+
+                <p>
+                    Manage companies, employees and teams together
+                    in one platform.
+                </p>
+            </div>
+
+            <form method="POST">
+
+    {% csrf_token %}
+
+    <input
+        type="text"
+        name="username"
+        placeholder="Username"
+    >
+
+    <input
+        type="password"
+        name="password"
+        placeholder="Password"
+    >
+
+    <div class="forgot-password">
+        <a href="{% url 'forgot_password' %}">
+            Forgot Password?
+        </a>
+    </div>
+
+    <button type="submit">
+        Login In
+    </button>
+
+</form>
+
+            <div class="separator">
+                OR
+            </div>
+
+            <div class="Need access?
+Contact Company Admin">
+
+                
+<div class="access-section">
+
+    <p>
+        Need access to OrgFlow?
+    </p>
+
+    <a href="{% url 'contact_admin' %}">
+    Contact Company Admin →
+</a>
+
+</div>
+    </a>
+
+</div>
+    </a>
+
+</div>
+    </a>
+
+</div>
+</p>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,99 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrgFlow Dashboard</title>
+
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="logo-area">
+            <div class="logo-title">
+                OrgFlow
+            </div>
+
+            <div class="logo-sub">
+                Company Management System
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="welcome">
+
+            <h1>
+                Welcome to OrgFlow Dashboard
+            </h1>
+
+            <p>
+                Everything you need to manage companies and employees in one unified platform.
+            </p>
+
+        </div>
+
+        <div class="dashboard-box">
+
+            <a href="/api/v1/companies/" class="item">
+
+                <div class="icon-circle">
+                    <i class="ti ti-building"></i>
+                </div>
+
+                <div>
+                    <p class="title">
+                        Manage Companies
+                    </p>
+
+                    <p class="sub">
+                        View and organize company records.
+                    </p>
+                </div>
+
+            </a>
+
+            <a href="/api/v1/employees/" class="item">
+
+                <div class="icon-circle">
+                    <i class="ti ti-users"></i>
+                </div>
+
+                <div>
+                    <p class="title">
+                        Manage Employees
+                    </p>
+
+                    <p class="sub">
+                        Manage employee information and roles.
+                    </p>
+                </div>
+
+            </a>
+
+        </div>
+
+        <div class="info-box">
+
+            <i class="ti ti-info-circle"></i>
+
+            <p>
+                OrgFlow provides a centralized workspace for managing companies and employees.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
